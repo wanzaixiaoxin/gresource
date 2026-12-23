@@ -1,0 +1,101 @@
+name: PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: pr-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    name: review
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+
+      - name: Check format and bilingual sync
+        id: review
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 .github/scripts/pr_review.py
+
+      - name: Check added links with lychee
+        id: lychee
+        if: steps.review.outputs.has_links == 'true'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: "--config .lychee.toml --no-progress added-links.txt"
+          fail: false
+          failIfEmpty: false
+          format: markdown
+          jobSummary: false
+
+      - name: Build report and comment on PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          MARKER: "<!-- gresource-pr-review -->"
+          HAS_LINKS: ${{ steps.review.outputs.has_links }}
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          {
+            echo "$MARKER"
+            echo "## 🤖 自动审核报告"
+            echo ""
+            cat pr-review-report.md
+            echo ""
+            echo "### 新增链接死链检查"
+            echo ""
+            if [ "$HAS_LINKS" != "true" ]; then
+              echo "ℹ️ 本次 PR 没有新增外部链接，跳过死链检查。"
+            elif [ "$LYCHEE_EXIT_CODE" = "0" ]; then
+              echo "✅ 本次新增的外部链接全部可访问。"
+            else
+              echo "❌ 发现无法访问的新增链接，请检查并修正（错误码 429 为限流，已按配置放行）："
+              echo ""
+              cat lychee/out.md
+            fi
+            echo ""
+            echo "> 报告由自动审核工作流生成，每次推送新提交后会自动更新。"
+          } > final-report.md
+
+          cat final-report.md >> "$GITHUB_STEP_SUMMARY"
+
+          comment_id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments?per_page=100" --paginate \
+            --jq "[.[] | select(.user.login == \"github-actions[bot]\") | select(.body | contains(\"$MARKER\"))][0].id // empty" || true)
+
+          if [ -n "$comment_id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$comment_id" -F body=@final-report.md > /dev/null \
+              || echo "Warning: failed to update PR comment (token may be read-only for fork PRs)."
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" -F body=@final-report.md > /dev/null \
+              || echo "Warning: failed to post PR comment (token may be read-only for fork PRs)."
+          fi
+
+      - name: Fail on blocking issues
+        env:
+          STRUCTURE_FAILED: ${{ steps.review.outputs.structure_failed }}
+          HAS_LINKS: ${{ steps.review.outputs.has_links }}
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          if [ "$STRUCTURE_FAILED" = "true" ]; then
+            echo "Blocking: format or bilingual sync errors found."
+            exit 1
+          fi
+          if [ "$HAS_LINKS" = "true" ] && [ "$LYCHEE_EXIT_CODE" != "0" ]; then
+            echo "Blocking: dead links found in newly added URLs."
+            exit 1
+          fi
+          echo "All PR review checks passed."
