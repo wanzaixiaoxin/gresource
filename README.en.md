@@ -2,6 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/wanzaixiaoxin/gresource/pulls)
+[![GitHub contributors](https://img.shields.io/github/contributors/wanzaixiaoxin/gresource)](https://github.com/wanzaixiaoxin/gresource/graphs/contributors)
 [![Link Checker](https://github.com/wanzaixiaoxin/gresource/actions/workflows/link-check.yml/badge.svg)](https://github.com/wanzaixiaoxin/gresource/actions/workflows/link-check.yml)
 
 [中文](README.md) | **English**
@@ -231,6 +232,12 @@ Multi-category assets in one place:
 ## 🤝 Contributing
 
 Issues and PRs are welcome — suggest more high-quality free asset resources!
+
+### Contributors
+
+Thanks to these people for contributing to this project:
+
+[![Contributors](https://contrib.rocks/image?repo=wanzaixiaoxin/gresource)](https://github.com/wanzaixiaoxin/gresource/graphs/contributors)
 
 ## License
 
