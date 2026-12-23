@@ -179,6 +179,7 @@
 |------|------|------|
 | [Game-Icons.net](https://game-icons.net/) | CC-BY 3.0 | ⭐ 4000+ 游戏专用图标（SVG） |
 | [Kenney UI 套件](https://kenney.nl/assets?q=ui) | CC0 | 完整游戏 UI 素材包 |
+| [World Pixel UI 免费样品](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker) | 自有协议 | Godot 4 / RPG Maker 像素 UI 样品与 100 个图标，可商用，禁止转售素材；AI 辅助（脚本绘制） |
 | [Ionicons](https://ionicons.com/) | MIT | 通用图标库 |
 | [SVG Repo](https://www.svgrepo.com/) | 混合 | 50万+ SVG 图标，可筛 CC0 |
 

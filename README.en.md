@@ -178,6 +178,7 @@ Multi-category assets in one place:
 |------|---------|-------------|
 | [Game-Icons.net](https://game-icons.net/) | CC-BY 3.0 | ⭐ 4,000+ game-specific icons (SVG) |
 | [Kenney UI Kits](https://kenney.nl/assets?q=ui) | CC0 | Complete game UI packs |
+| [World Pixel UI free samples](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker) | Custom | Pixel UI samples for Godot 4 / RPG Maker and 100 icons; commercial use OK, no asset resale; AI assisted (script-drawn) |
 | [Ionicons](https://ionicons.com/) | MIT | General-purpose icon set |
 | [SVG Repo](https://www.svgrepo.com/) | Mixed | 500k+ SVG icons, CC0 filterable |
 
