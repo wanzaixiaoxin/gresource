@@ -1,0 +1,1689 @@
+{
+  "version": 1,
+  "updated": "2026-12-24",
+  "curated_cc0": [
+    "kenney-nl",
+    "pixel-frog",
+    "quaternius",
+    "mint-free-3d-models",
+    "ambientcg",
+    "poly-haven",
+    "kenney-音频包",
+    "ui-pack"
+  ],
+  "categories": [
+    {
+      "id": "index-repos",
+      "title_zh": "GitHub 索引仓库",
+      "title_en": "GitHub Index Repositories",
+      "intro_zh": "其他优秀的同类索引仓库：",
+      "intro_en": "Other great curated lists:",
+      "columns": "repo",
+      "group": "meta"
+    },
+    {
+      "id": "ai-search",
+      "title_zh": "搜索 / 索引类",
+      "title_en": "Search / Index",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "ai",
+      "group": "ai"
+    },
+    {
+      "id": "ai-generate",
+      "title_zh": "AI 生成类",
+      "title_en": "AI Generation",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "ai",
+      "group": "ai"
+    },
+    {
+      "id": "all-in-one",
+      "title_zh": "综合素材站",
+      "title_en": "All-in-One Asset Sites",
+      "intro_zh": "多类别素材一站式获取：",
+      "intro_en": "Multi-category assets in one place:",
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "kenney-packs",
+      "title_zh": "Kenney 精选素材包（全部 CC0）",
+      "title_en": "Curated Kenney Packs (all CC0)",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "pack",
+      "group": "asset"
+    },
+    {
+      "id": "2d",
+      "title_zh": "2D 图片 / 精灵 / 像素画",
+      "title_en": "2D Art / Sprites / Pixel Art",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "3d",
+      "title_zh": "3D 模型",
+      "title_en": "3D Models",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "textures",
+      "title_zh": "贴图 / 材质",
+      "title_en": "Textures / Materials",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "sfx",
+      "title_zh": "音效",
+      "title_en": "Sound Effects",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "music",
+      "title_zh": "音乐",
+      "title_en": "Music",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "icons",
+      "title_zh": "图标 / UI",
+      "title_en": "Icons / UI",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "site",
+      "group": "asset"
+    },
+    {
+      "id": "fonts",
+      "title_zh": "字体",
+      "title_en": "Fonts",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "font2",
+      "group": "asset"
+    },
+    {
+      "id": "tools",
+      "title_zh": "素材制作工具",
+      "title_en": "Asset Creation Tools",
+      "intro_zh": null,
+      "intro_en": null,
+      "columns": "tool",
+      "group": "meta"
+    }
+  ],
+  "resources": [
+    {
+      "id": "calinou-awesome-gamedev",
+      "category": "index-repos",
+      "name": "Calinou/awesome-gamedev",
+      "name_en": "Calinou/awesome-gamedev",
+      "url": "https://github.com/Calinou/awesome-gamedev",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "经典 awesome 列表，自由/开源游戏开发资源",
+      "desc_en": "Classic awesome list of free/libre game development resources"
+    },
+    {
+      "id": "skywind3000-awesome-gamedev",
+      "category": "index-repos",
+      "name": "skywind3000/awesome-gamedev",
+      "name_en": "skywind3000/awesome-gamedev",
+      "url": "https://github.com/skywind3000/awesome-gamedev",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "游戏开发资源大全（素材、工具、引擎、教程）",
+      "desc_en": "Gamedev resources: assets, tools, engines, tutorials"
+    },
+    {
+      "id": "madjin-awesome-cc0",
+      "category": "index-repos",
+      "name": "madjin/awesome-cc0",
+      "name_en": "madjin/awesome-cc0",
+      "url": "https://github.com/madjin/awesome-cc0",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "专门收集 CC0 免版权素材",
+      "desc_en": "Dedicated to CC0 (public domain) assets"
+    },
+    {
+      "id": "hotpotdesign-game-assets-and-resources",
+      "category": "index-repos",
+      "name": "HotpotDesign/Game-Assets-And-Resources",
+      "name_en": "HotpotDesign/Game-Assets-And-Resources",
+      "url": "https://github.com/HotpotDesign/Game-Assets-And-Resources",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "150+ 素材站点整理（免费 + 付费）",
+      "desc_en": "150+ asset sites (free + paid)"
+    },
+    {
+      "id": "teamgravitydev-gamedev-free-resources",
+      "category": "index-repos",
+      "name": "teamgravitydev/gamedev-free-resources",
+      "name_en": "teamgravitydev/gamedev-free-resources",
+      "url": "https://github.com/teamgravitydev/gamedev-free-resources",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "完全免费的 2D/3D/音频素材整理",
+      "desc_en": "Completely free 2D/3D/audio assets"
+    },
+    {
+      "id": "ahnerd-creative-commons-game-assets-collection",
+      "category": "index-repos",
+      "name": "ahnerd/creative-commons-game-assets-collection",
+      "name_en": "ahnerd/creative-commons-game-assets-collection",
+      "url": "https://github.com/ahnerd/creative-commons-game-assets-collection",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "CC 协议素材站集合",
+      "desc_en": "Creative Commons asset site collection"
+    },
+    {
+      "id": "butstill-unityresourcemegalist",
+      "category": "index-repos",
+      "name": "butStill/UnityResourceMegaList",
+      "name_en": "butStill/UnityResourceMegaList",
+      "url": "https://github.com/butStill/UnityResourceMegaList",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "偏 Unity 的免费资源大列表",
+      "desc_en": "Unity-focused free resource mega list"
+    },
+    {
+      "id": "sudoriaa-game-asset-finder-mcp",
+      "category": "ai-search",
+      "name": "sudoriaa/game-asset-finder-mcp",
+      "name_en": "sudoriaa/game-asset-finder-mcp",
+      "url": "https://github.com/sudoriaa/game-asset-finder-mcp",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "「搜索优先」MCP，聚合多个公开素材源 + 本地素材库，支持中文关键词扩展、许可标注",
+      "desc_en": "Search-first MCP aggregating multiple public asset sources + local libraries, with keyword expansion and license labeling",
+      "featured": true,
+      "type": {
+        "zh": "MCP",
+        "en": "MCP"
+      }
+    },
+    {
+      "id": "zhsj0089944-roblox-free-assets-skill",
+      "category": "ai-search",
+      "name": "zhsj0089944/roblox-free-assets.skill",
+      "name_en": "zhsj0089944/roblox-free-assets.skill",
+      "url": "https://github.com/zhsj0089944/roblox-free-assets.skill",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "4176+ 免费商用图标本地索引，搜索→下载→转换全流程，支持中文关键词",
+      "desc_en": "Local index of 4,176+ free commercial-use icons; search → download → convert pipeline",
+      "type": {
+        "zh": "Skill",
+        "en": "Skill"
+      }
+    },
+    {
+      "id": "lightblink-cocos-asset-forge-mcp",
+      "category": "ai-generate",
+      "name": "lightblink/cocos-asset-forge-mcp",
+      "name_en": "lightblink/cocos-asset-forge-mcp",
+      "url": "https://github.com/lightblink/cocos-asset-forge-mcp",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "🇨🇳 面向 Cocos Creator，生成精灵图/序列帧/瓦片图/UI/音效并自动适配导入",
+      "desc_en": "For Cocos Creator: generate sprites, sprite sheets, tilesets, UI, SFX with auto engine-ready processing",
+      "type": {
+        "zh": "MCP",
+        "en": "MCP"
+      }
+    },
+    {
+      "id": "flux159-mcp-game-asset-gen",
+      "category": "ai-generate",
+      "name": "Flux159/mcp-game-asset-gen",
+      "name_en": "Flux159/mcp-game-asset-gen",
+      "url": "https://github.com/Flux159/mcp-game-asset-gen",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "生成角色设定图、像素画（支持透明背景）、贴图、图生 3D（GLB）",
+      "desc_en": "Character sheets, pixel art (transparent bg), textures, image-to-3D (GLB)",
+      "type": {
+        "zh": "MCP",
+        "en": "MCP"
+      }
+    },
+    {
+      "id": "ludo-ai-ludo-mcp",
+      "category": "ai-generate",
+      "name": "Ludo-AI/ludo-mcp",
+      "name_en": "Ludo-AI/ludo-mcp",
+      "url": "https://github.com/Ludo-AI/ludo-mcp",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "商业 API：精灵、3D 模型、骨骼动画、音效、音乐、配音（需 API key）",
+      "desc_en": "Commercial API: sprites, 3D models, rigging/animation, SFX, music, voice (API key required)",
+      "type": {
+        "zh": "MCP",
+        "en": "MCP"
+      }
+    },
+    {
+      "id": "ybuild-ai-ai-game-art-pipeline-skill",
+      "category": "ai-generate",
+      "name": "ybuild-ai/ai-game-art-pipeline-skill",
+      "name_en": "ybuild-ai/ai-game-art-pipeline-skill",
+      "url": "https://github.com/ybuild-ai/ai-game-art-pipeline-skill",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "教 Agent 把 AI 图/视频处理成可在游戏运行时使用的素材（去背、帧提取、QA）",
+      "desc_en": "Teaches agents to turn AI images/videos into runtime-ready assets (background removal, frame extraction, QA)",
+      "type": {
+        "zh": "Skill",
+        "en": "Skill"
+      }
+    },
+    {
+      "id": "chongdashu-ai-game-spritesheets",
+      "category": "ai-generate",
+      "name": "chongdashu/ai-game-spritesheets",
+      "name_en": "chongdashu/ai-game-spritesheets",
+      "url": "https://github.com/chongdashu/ai-game-spritesheets",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "用 GPT Image + Seedance 生成一致性角色精灵表/行走循环的 prompt 管线",
+      "desc_en": "Prompt pipeline for consistent character spritesheets/walk cycles with GPT Image + Seedance",
+      "type": {
+        "zh": "管线",
+        "en": "Pipeline"
+      }
+    },
+    {
+      "id": "kenney-nl",
+      "category": "all-in-one",
+      "name": "Kenney.nl",
+      "name_en": "Kenney.nl",
+      "url": "https://kenney.nl/assets",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "4万+ 素材（2D/3D/UI/音频），免费素材的金标准",
+      "desc_en": "40,000+ assets (2D/3D/UI/audio) — the gold standard of free game assets",
+      "featured": true
+    },
+    {
+      "id": "opengameart-org",
+      "category": "all-in-one",
+      "name": "OpenGameArt.org",
+      "name_en": "OpenGameArt.org",
+      "url": "https://opengameart.org/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "社区驱动，可按 CC0/CC-BY/GPL 筛选",
+      "desc_en": "Community-driven; filter by CC0/CC-BY/GPL"
+    },
+    {
+      "id": "itch-io-素材区",
+      "category": "all-in-one",
+      "name": "itch.io 素材区",
+      "name_en": "itch.io Assets",
+      "url": "https://itch.io/game-assets",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "大量免费/付费素材包，常有限免",
+      "desc_en": "Tons of free/paid asset packs, frequent limited-time freebies"
+    },
+    {
+      "id": "craftpix",
+      "category": "all-in-one",
+      "name": "CraftPix",
+      "name_en": "CraftPix",
+      "url": "https://craftpix.net/freebies/",
+      "license": "Custom",
+      "license_label": {
+        "zh": "免费区可商用",
+        "en": "Freebies OK for commercial"
+      },
+      "commercial": true,
+      "attribution": null,
+      "desc_zh": "高质量 2D 素材，免费区持续更新",
+      "desc_en": "High-quality 2D assets, regularly updated free section"
+    },
+    {
+      "id": "gameart2d",
+      "category": "all-in-one",
+      "name": "GameArt2D",
+      "name_en": "GameArt2D",
+      "url": "https://www.gameart2d.com/freebies.html",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "2D 游戏美术免费区",
+      "desc_en": "2D game art freebies"
+    },
+    {
+      "id": "space-shooter-redux",
+      "category": "kenney-packs",
+      "name": "Space Shooter Redux",
+      "name_en": "Space Shooter Redux",
+      "url": "https://kenney.nl/assets/space-shooter-redux",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "太空射击素材（295 个文件：飞船/激光/特效）",
+      "desc_en": "Space shooter assets (295 files: ships/lasers/VFX)",
+      "type": {
+        "zh": "2D",
+        "en": "2D"
+      }
+    },
+    {
+      "id": "ui-pack",
+      "category": "kenney-packs",
+      "name": "UI Pack",
+      "name_en": "UI Pack",
+      "url": "https://kenney.nl/assets/ui-pack",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "通用 UI（430 个文件：按钮/面板/滑条）",
+      "desc_en": "General UI (430 files: buttons/panels/sliders)",
+      "type": {
+        "zh": "2D/UI",
+        "en": "2D/UI"
+      }
+    },
+    {
+      "id": "ui-pack-sci-fi",
+      "category": "kenney-packs",
+      "name": "UI Pack - Sci-Fi",
+      "name_en": "UI Pack - Sci-Fi",
+      "url": "https://kenney.nl/assets/ui-pack-sci-fi",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "科幻风 UI",
+      "desc_en": "Sci-fi style UI",
+      "type": {
+        "zh": "2D/UI",
+        "en": "2D/UI"
+      }
+    },
+    {
+      "id": "game-icons",
+      "category": "kenney-packs",
+      "name": "Game Icons",
+      "name_en": "Game Icons",
+      "url": "https://kenney.nl/assets/game-icons",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "通用游戏图标",
+      "desc_en": "General game icons",
+      "type": {
+        "zh": "2D/图标",
+        "en": "2D/Icons"
+      }
+    },
+    {
+      "id": "input-prompts",
+      "category": "kenney-packs",
+      "name": "Input Prompts",
+      "name_en": "Input Prompts",
+      "url": "https://kenney.nl/assets/input-prompts",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "手柄/键鼠按键提示图（Xbox/PS/Switch/Steam Deck 等）",
+      "desc_en": "Controller/keyboard button prompts (Xbox/PS/Switch/Steam Deck, etc.)",
+      "type": {
+        "zh": "2D/UI",
+        "en": "2D/UI"
+      }
+    },
+    {
+      "id": "fantasy-ui-borders",
+      "category": "kenney-packs",
+      "name": "Fantasy UI Borders",
+      "name_en": "Fantasy UI Borders",
+      "url": "https://kenney.nl/assets/fantasy-ui-borders",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "奇幻风 UI 边框",
+      "desc_en": "Fantasy UI borders",
+      "type": {
+        "zh": "2D/UI",
+        "en": "2D/UI"
+      }
+    },
+    {
+      "id": "impact-sounds",
+      "category": "kenney-packs",
+      "name": "Impact Sounds",
+      "name_en": "Impact Sounds",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "打击/碰撞音效（130 个文件）",
+      "desc_en": "Hit/impact SFX (130 files)",
+      "type": {
+        "zh": "音频",
+        "en": "Audio"
+      }
+    },
+    {
+      "id": "interface-sounds",
+      "category": "kenney-packs",
+      "name": "Interface Sounds",
+      "name_en": "Interface Sounds",
+      "url": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "UI 交互音效",
+      "desc_en": "UI interaction SFX",
+      "type": {
+        "zh": "音频",
+        "en": "Audio"
+      }
+    },
+    {
+      "id": "rpg-audio",
+      "category": "kenney-packs",
+      "name": "RPG Audio",
+      "name_en": "RPG Audio",
+      "url": "https://kenney.nl/assets/rpg-audio",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "RPG 音效包",
+      "desc_en": "RPG sound pack",
+      "type": {
+        "zh": "音频",
+        "en": "Audio"
+      }
+    },
+    {
+      "id": "casino-audio",
+      "category": "kenney-packs",
+      "name": "Casino Audio",
+      "name_en": "Casino Audio",
+      "url": "https://kenney.nl/assets/casino-audio",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "棋牌/赌场音效",
+      "desc_en": "Card/casino SFX",
+      "type": {
+        "zh": "音频",
+        "en": "Audio"
+      }
+    },
+    {
+      "id": "sci-fi-sounds",
+      "category": "kenney-packs",
+      "name": "Sci-fi Sounds",
+      "name_en": "Sci-fi Sounds",
+      "url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "科幻音效",
+      "desc_en": "Sci-fi SFX",
+      "type": {
+        "zh": "音频",
+        "en": "Audio"
+      }
+    },
+    {
+      "id": "kenney-fonts",
+      "category": "kenney-packs",
+      "name": "Kenney Fonts",
+      "name_en": "Kenney Fonts",
+      "url": "https://kenney.nl/assets/kenney-fonts",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "游戏风格字体集",
+      "desc_en": "Game-style font collection",
+      "type": {
+        "zh": "字体",
+        "en": "Fonts"
+      }
+    },
+    {
+      "id": "2d-kenney-nl",
+      "category": "2d",
+      "name": "Kenney.nl",
+      "name_en": "Kenney.nl",
+      "url": "https://kenney.nl/assets",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "精灵、瓦片集、UI 套件",
+      "desc_en": "Sprites, tilesets, UI kits"
+    },
+    {
+      "id": "opengameart",
+      "category": "2d",
+      "name": "OpenGameArt",
+      "name_en": "OpenGameArt",
+      "url": "https://opengameart.org/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "像素画、精灵表、角色动画",
+      "desc_en": "Pixel art, spritesheets, character animations"
+    },
+    {
+      "id": "pixel-frog",
+      "category": "2d",
+      "name": "Pixel Frog",
+      "name_en": "Pixel Frog",
+      "url": "https://pixelfrog-assets.itch.io/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "高质量像素风素材包",
+      "desc_en": "High-quality pixel art packs"
+    },
+    {
+      "id": "0x72",
+      "category": "2d",
+      "name": "0x72",
+      "name_en": "0x72",
+      "url": "https://0x72.itch.io/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "像素风角色/环境素材",
+      "desc_en": "Pixel-style characters/environments"
+    },
+    {
+      "id": "spritelib",
+      "category": "2d",
+      "name": "SpriteLib",
+      "name_en": "SpriteLib",
+      "url": "https://widgetworx.com/spritelib/",
+      "license": "Free",
+      "license_label": {
+        "zh": "免费",
+        "en": "Free"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "经典免费精灵库",
+      "desc_en": "Classic free sprite library"
+    },
+    {
+      "id": "lpc-spritesheet-generator",
+      "category": "2d",
+      "name": "LPC Spritesheet Generator",
+      "name_en": "LPC Spritesheet Generator",
+      "url": "https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator/",
+      "license": "CC-BY-SA / GPL",
+      "license_label": {
+        "zh": "CC-BY-SA / GPL",
+        "en": "CC-BY-SA / GPL"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "万能 2D 角色生成器",
+      "desc_en": "Universal 2D character generator"
+    },
+    {
+      "id": "pixabay",
+      "category": "2d",
+      "name": "Pixabay",
+      "name_en": "Pixabay",
+      "url": "https://pixabay.com/",
+      "license": "Pixabay",
+      "license_label": {
+        "zh": "自有协议",
+        "en": "Pixabay license"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "免费插画、矢量图，无需署名",
+      "desc_en": "Free illustrations & vectors, no attribution"
+    },
+    {
+      "id": "stickpng",
+      "category": "2d",
+      "name": "StickPNG",
+      "name_en": "StickPNG",
+      "url": "https://www.stickpng.com/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "透明背景 PNG",
+      "desc_en": "Transparent-background PNGs"
+    },
+    {
+      "id": "ambientcg",
+      "category": "textures",
+      "name": "ambientCG",
+      "name_en": "ambientCG",
+      "url": "https://ambientcg.com/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "1500+ PBR 材质，全贴图组",
+      "desc_en": "1,500+ PBR materials with full map sets",
+      "featured": true
+    },
+    {
+      "id": "poly-haven",
+      "category": "textures",
+      "name": "Poly Haven",
+      "name_en": "Poly Haven",
+      "url": "https://polyhaven.com/textures",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "照片级 PBR 材质",
+      "desc_en": "Photorealistic PBR materials"
+    },
+    {
+      "id": "3dtextures-me",
+      "category": "textures",
+      "name": "3DTextures.me",
+      "name_en": "3DTextures.me",
+      "url": "https://3dtextures.me/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "1000+ 无缝 PBR 材质",
+      "desc_en": "1,000+ seamless PBR materials"
+    },
+    {
+      "id": "texture-ninja",
+      "category": "textures",
+      "name": "Texture Ninja",
+      "name_en": "Texture Ninja",
+      "url": "https://texture.ninja/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "5000+ 贴图",
+      "desc_en": "5,000+ textures"
+    },
+    {
+      "id": "share-textures",
+      "category": "textures",
+      "name": "Share Textures",
+      "name_en": "Share Textures",
+      "url": "https://www.sharetextures.com/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "PBR 材质库",
+      "desc_en": "PBR material library"
+    },
+    {
+      "id": "textures-com",
+      "category": "textures",
+      "name": "Textures.com",
+      "name_en": "Textures.com",
+      "url": "https://www.textures.com/",
+      "license": "Free quota",
+      "license_label": {
+        "zh": "免费额度",
+        "en": "Free quota"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "每日免费下载额度",
+      "desc_en": "Daily free download credits"
+    },
+    {
+      "id": "opengameart-textures",
+      "category": "textures",
+      "name": "OpenGameArt - Textures",
+      "name_en": "OpenGameArt - Textures",
+      "url": "https://opengameart.org/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "游戏向贴图",
+      "desc_en": "Game-oriented textures"
+    },
+    {
+      "id": "freesound",
+      "category": "sfx",
+      "name": "Freesound",
+      "name_en": "Freesound",
+      "url": "https://freesound.org/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "最大音效社区，注意筛选 CC0",
+      "desc_en": "Largest SFX community — filter for CC0",
+      "featured": true
+    },
+    {
+      "id": "kenney-音频包",
+      "category": "sfx",
+      "name": "Kenney 音频包",
+      "name_en": "Kenney Audio",
+      "url": "https://kenney.nl/assets?q=audio",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "游戏音效/UI 音效",
+      "desc_en": "Game SFX / UI sounds"
+    },
+    {
+      "id": "zapsplat",
+      "category": "sfx",
+      "name": "Zapsplat",
+      "name_en": "Zapsplat",
+      "url": "https://www.zapsplat.com/",
+      "license": "Custom",
+      "license_label": {
+        "zh": "免费需署名",
+        "en": "Free w/ attribution"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "10万+ 音效和音乐",
+      "desc_en": "100,000+ SFX & music"
+    },
+    {
+      "id": "gamesounds-xyz",
+      "category": "sfx",
+      "name": "GameSounds.xyz",
+      "name_en": "GameSounds.xyz",
+      "url": "https://gamesounds.xyz/",
+      "license": "Free",
+      "license_label": {
+        "zh": "免费",
+        "en": "Free"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "专为游戏整理的音效",
+      "desc_en": "SFX curated for games"
+    },
+    {
+      "id": "soundbible",
+      "category": "sfx",
+      "name": "SoundBible",
+      "name_en": "SoundBible",
+      "url": "https://soundbible.com/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免版税音效存档",
+      "desc_en": "Royalty-free SFX archive"
+    },
+    {
+      "id": "pixabay-音效",
+      "category": "sfx",
+      "name": "Pixabay 音效",
+      "name_en": "Pixabay SFX",
+      "url": "https://pixabay.com/sound-effects/",
+      "license": "Pixabay",
+      "license_label": {
+        "zh": "自有协议",
+        "en": "Pixabay license"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "免费音效，无需署名",
+      "desc_en": "Free SFX, no attribution"
+    },
+    {
+      "id": "incompetech-kevin-macleod",
+      "category": "music",
+      "name": "Incompetech (Kevin MacLeod)",
+      "name_en": "Incompetech (Kevin MacLeod)",
+      "url": "https://incompetech.com/",
+      "license": "CC-BY",
+      "license_label": {
+        "zh": "CC-BY",
+        "en": "CC-BY"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "海量免版税 BGM，按风格/情绪分类",
+      "desc_en": "Massive royalty-free BGM catalog by genre/mood",
+      "featured": true
+    },
+    {
+      "id": "free-music-archive",
+      "category": "music",
+      "name": "Free Music Archive",
+      "name_en": "Free Music Archive",
+      "url": "https://freemusicarchive.org/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "公共领域/CC 音乐",
+      "desc_en": "Public domain / CC music"
+    },
+    {
+      "id": "musopen",
+      "category": "music",
+      "name": "Musopen",
+      "name_en": "Musopen",
+      "url": "https://musopen.org/music/",
+      "license": "Public domain",
+      "license_label": {
+        "zh": "公共领域",
+        "en": "Public domain"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "古典音乐",
+      "desc_en": "Classical music"
+    },
+    {
+      "id": "opengameart-music",
+      "category": "music",
+      "name": "OpenGameArt - Music",
+      "name_en": "OpenGameArt - Music",
+      "url": "https://opengameart.org/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "游戏向 BGM",
+      "desc_en": "Game-oriented BGM"
+    },
+    {
+      "id": "bensound",
+      "category": "music",
+      "name": "Bensound",
+      "name_en": "Bensound",
+      "url": "https://www.bensound.com/",
+      "license": "Custom",
+      "license_label": {
+        "zh": "免费需署名",
+        "en": "Free w/ attribution"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "背景音乐",
+      "desc_en": "Background music"
+    },
+    {
+      "id": "silverman-sound",
+      "category": "music",
+      "name": "Silverman Sound",
+      "name_en": "Silverman Sound",
+      "url": "https://www.silvermansound.com/free-music",
+      "license": "CC-BY",
+      "license_label": {
+        "zh": "CC-BY",
+        "en": "CC-BY"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "免费游戏音乐",
+      "desc_en": "Free game music"
+    },
+    {
+      "id": "game-icons-net",
+      "category": "icons",
+      "name": "Game-Icons.net",
+      "name_en": "Game-Icons.net",
+      "url": "https://game-icons.net/",
+      "license": "CC-BY 3.0",
+      "license_label": {
+        "zh": "CC-BY 3.0",
+        "en": "CC-BY 3.0"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "4000+ 游戏专用图标（SVG）",
+      "desc_en": "4,000+ game-specific icons (SVG)",
+      "featured": true
+    },
+    {
+      "id": "kenney-ui-套件",
+      "category": "icons",
+      "name": "Kenney UI 套件",
+      "name_en": "Kenney UI Kits",
+      "url": "https://kenney.nl/assets?q=ui",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "完整游戏 UI 素材包",
+      "desc_en": "Complete game UI packs"
+    },
+    {
+      "id": "world-pixel-ui-免费样品",
+      "category": "icons",
+      "name": "World Pixel UI 免费样品",
+      "name_en": "World Pixel UI free samples",
+      "url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker",
+      "license": "Custom",
+      "license_label": {
+        "zh": "自有协议",
+        "en": "Custom"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "Godot 4 / RPG Maker 像素 UI 样品与 100 个图标，可商用，禁止转售素材；AI 辅助（脚本绘制）",
+      "desc_en": "Pixel UI samples for Godot 4 / RPG Maker and 100 icons; commercial use OK, no asset resale; AI assisted (script-drawn)"
+    },
+    {
+      "id": "ionicons",
+      "category": "icons",
+      "name": "Ionicons",
+      "name_en": "Ionicons",
+      "url": "https://ionicons.com/",
+      "license": "MIT",
+      "license_label": {
+        "zh": "MIT",
+        "en": "MIT"
+      },
+      "commercial": true,
+      "attribution": true,
+      "desc_zh": "通用图标库",
+      "desc_en": "General-purpose icon set"
+    },
+    {
+      "id": "svg-repo",
+      "category": "icons",
+      "name": "SVG Repo",
+      "name_en": "SVG Repo",
+      "url": "https://www.svgrepo.com/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "50万+ SVG 图标，可筛 CC0",
+      "desc_en": "500k+ SVG icons, CC0 filterable"
+    },
+    {
+      "id": "google-fonts",
+      "category": "fonts",
+      "name": "Google Fonts",
+      "name_en": "Google Fonts",
+      "url": "https://fonts.google.com/",
+      "license": "Open source",
+      "license_label": {
+        "zh": "开源字体，可商用",
+        "en": "Open-source fonts, commercial OK"
+      },
+      "commercial": true,
+      "attribution": null,
+      "desc_zh": "开源字体，可商用",
+      "desc_en": "Open-source fonts, commercial OK"
+    },
+    {
+      "id": "font-squirrel",
+      "category": "fonts",
+      "name": "Font Squirrel",
+      "name_en": "Font Squirrel",
+      "url": "https://www.fontsquirrel.com/",
+      "license": "Custom",
+      "license_label": {
+        "zh": "免费商用字体筛选",
+        "en": "Filtered free-for-commercial fonts"
+      },
+      "commercial": true,
+      "attribution": null,
+      "desc_zh": "免费商用字体筛选",
+      "desc_en": "Filtered free-for-commercial fonts"
+    },
+    {
+      "id": "dafont",
+      "category": "fonts",
+      "name": "DaFont",
+      "name_en": "DaFont",
+      "url": "https://www.dafont.com/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "注意区分个人/商用许可",
+        "en": "Check personal vs. commercial license per font"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "注意区分个人/商用许可",
+      "desc_en": "Check personal vs. commercial license per font"
+    },
+    {
+      "id": "font-library",
+      "category": "fonts",
+      "name": "Font Library",
+      "name_en": "Font Library",
+      "url": "https://fontlibrary.org/",
+      "license": "Free",
+      "license_label": {
+        "zh": "自由字体",
+        "en": "Libre fonts"
+      },
+      "commercial": true,
+      "attribution": null,
+      "desc_zh": "自由字体",
+      "desc_en": "Libre fonts"
+    },
+    {
+      "id": "blender",
+      "category": "tools",
+      "name": "Blender",
+      "name_en": "Blender",
+      "url": "https://www.blender.org/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费开源 3D 建模/动画",
+      "desc_en": "Free & open-source 3D modeling/animation",
+      "featured": true,
+      "type": {
+        "zh": "3D",
+        "en": "3D"
+      }
+    },
+    {
+      "id": "aseprite",
+      "category": "tools",
+      "name": "Aseprite",
+      "name_en": "Aseprite",
+      "url": "https://www.aseprite.org/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "行业标准（付费$20，可自行编译免费）",
+      "desc_en": "Industry standard ($20, or free if self-compiled)",
+      "type": {
+        "zh": "像素画",
+        "en": "Pixel art"
+      }
+    },
+    {
+      "id": "piskel",
+      "category": "tools",
+      "name": "Piskel",
+      "name_en": "Piskel",
+      "url": "https://www.piskelapp.com/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费在线像素画编辑器",
+      "desc_en": "Free online pixel art editor",
+      "type": {
+        "zh": "像素画",
+        "en": "Pixel art"
+      }
+    },
+    {
+      "id": "gimp",
+      "category": "tools",
+      "name": "GIMP",
+      "name_en": "GIMP",
+      "url": "https://www.gimp.org/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费开源图像编辑",
+      "desc_en": "Free & open-source image editor",
+      "type": {
+        "zh": "图像",
+        "en": "Image"
+      }
+    },
+    {
+      "id": "krita",
+      "category": "tools",
+      "name": "Krita",
+      "name_en": "Krita",
+      "url": "https://krita.org/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费开源数字绘画",
+      "desc_en": "Free & open-source digital painting",
+      "type": {
+        "zh": "绘画",
+        "en": "Painting"
+      }
+    },
+    {
+      "id": "bfxr",
+      "category": "tools",
+      "name": "Bfxr",
+      "name_en": "Bfxr",
+      "url": "https://www.bfxr.net/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "经典 8-bit 音效生成器",
+      "desc_en": "Classic 8-bit SFX generator",
+      "type": {
+        "zh": "音效",
+        "en": "SFX"
+      }
+    },
+    {
+      "id": "chiptone",
+      "category": "tools",
+      "name": "ChipTone",
+      "name_en": "ChipTone",
+      "url": "https://sfbgames.itch.io/chiptone",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "在线音效生成器",
+      "desc_en": "Online SFX generator",
+      "type": {
+        "zh": "音效",
+        "en": "SFX"
+      }
+    },
+    {
+      "id": "lmms",
+      "category": "tools",
+      "name": "LMMS",
+      "name_en": "LMMS",
+      "url": "https://lmms.io/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费开源音乐制作",
+      "desc_en": "Free & open-source music production",
+      "type": {
+        "zh": "音乐",
+        "en": "Music"
+      }
+    },
+    {
+      "id": "audacity",
+      "category": "tools",
+      "name": "Audacity",
+      "name_en": "Audacity",
+      "url": "https://www.audacityteam.org/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费开源音频编辑",
+      "desc_en": "Free & open-source audio editor",
+      "type": {
+        "zh": "音频",
+        "en": "Audio"
+      }
+    },
+    {
+      "id": "tiled",
+      "category": "tools",
+      "name": "Tiled",
+      "name_en": "Tiled",
+      "url": "https://www.mapeditor.org/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "2D 瓦片地图编辑器",
+      "desc_en": "2D tilemap editor",
+      "type": {
+        "zh": "地图",
+        "en": "Maps"
+      }
+    },
+    {
+      "id": "lospec",
+      "category": "tools",
+      "name": "Lospec",
+      "name_en": "Lospec",
+      "url": "https://lospec.com/",
+      "license": "N/A",
+      "license_label": {
+        "zh": "N/A",
+        "en": "N/A"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "像素画调色板/教程",
+      "desc_en": "Pixel art palettes & tutorials",
+      "type": {
+        "zh": "调色板",
+        "en": "Palettes"
+      }
+    },
+    {
+      "id": "quaternius",
+      "category": "3d",
+      "name": "Quaternius",
+      "name_en": "Quaternius",
+      "url": "https://quaternius.com/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "大量低多边形 3D 素材包",
+      "desc_en": "Huge library of low-poly 3D packs",
+      "featured": true
+    },
+    {
+      "id": "kaykit",
+      "category": "3d",
+      "name": "KayKit",
+      "name_en": "KayKit",
+      "url": "https://kaylousberg.itch.io/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "精致低模角色/环境包",
+      "desc_en": "Polished low-poly character/environment kits"
+    },
+    {
+      "id": "3d-kenney-nl",
+      "category": "3d",
+      "name": "Kenney.nl",
+      "name_en": "Kenney.nl",
+      "url": "https://kenney.nl/assets",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "2D + 3D 素材",
+      "desc_en": "2D + 3D assets"
+    },
+    {
+      "id": "3d-poly-haven",
+      "category": "3d",
+      "name": "Poly Haven",
+      "name_en": "Poly Haven",
+      "url": "https://polyhaven.com/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "专业级 3D 模型 / 贴图 / HDRI",
+      "desc_en": "Professional-grade models / textures / HDRIs"
+    },
+    {
+      "id": "mint-free-3d-models",
+      "category": "3d",
+      "name": "Mint Free 3D Models",
+      "name_en": "Mint Free 3D Models",
+      "url": "https://mint.gg/free-3d-models",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "8,500+ 免费带贴图 GLB 3D 模型，免登录下载，附带 [AI 3D 生成](https://mint.gg/free-ai-3d-model-generator) 与 [3D MCP](https://mint.gg/3d-mcp-server)",
+      "desc_en": "8,500+ free textured GLB 3D models, no login required; includes [AI 3D generation](https://mint.gg/free-ai-3d-model-generator) and [3D MCP](https://mint.gg/3d-mcp-server)",
+      "featured": true
+    },
+    {
+      "id": "sketchfab-cc-筛选",
+      "category": "3d",
+      "name": "Sketchfab (CC 筛选)",
+      "name_en": "Sketchfab (CC filter)",
+      "url": "https://sketchfab.com/search?licenses=322ec74963fa419b29cbee4cc6e15dc&type=models",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "可筛选 CC0/CC-BY 模型",
+      "desc_en": "Filterable by CC0/CC-BY"
+    },
+    {
+      "id": "mixamo",
+      "category": "3d",
+      "name": "Mixamo",
+      "name_en": "Mixamo",
+      "url": "https://www.mixamo.com/",
+      "license": "Custom",
+      "license_label": {
+        "zh": "免费可商用",
+        "en": "Free for commercial"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "Adobe 角色模型 + 自动骨骼动画",
+      "desc_en": "Adobe character models + auto-rigging & animation",
+      "featured": true
+    },
+    {
+      "id": "blendswap",
+      "category": "3d",
+      "name": "BlendSwap",
+      "name_en": "BlendSwap",
+      "url": "https://www.blendswap.com/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "Blender 模型社区，可筛 CC0",
+      "desc_en": "Blender model community, CC0 filterable"
+    },
+    {
+      "id": "the-base-mesh",
+      "category": "3d",
+      "name": "The Base Mesh",
+      "name_en": "The Base Mesh",
+      "url": "https://thebasemesh.com/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "900+ 基础网格模型",
+      "desc_en": "900+ base meshes"
+    },
+    {
+      "id": "free3d",
+      "category": "3d",
+      "name": "Free3D",
+      "name_en": "Free3D",
+      "url": "https://free3d.com/",
+      "license": "Mixed",
+      "license_label": {
+        "zh": "混合",
+        "en": "Mixed"
+      },
+      "commercial": null,
+      "attribution": null,
+      "desc_zh": "免费 3D 模型集合",
+      "desc_en": "Free 3D model collection"
+    },
+    {
+      "id": "nasa-3d",
+      "category": "3d",
+      "name": "NASA 3D",
+      "name_en": "NASA 3D",
+      "url": "https://nasa3d.arc.nasa.gov/",
+      "license": "Public domain",
+      "license_label": {
+        "zh": "公共领域",
+        "en": "Public domain"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "NASA 官方航天模型",
+      "desc_en": "Official NASA space models"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# CI / local review artifacts
+added-links.txt
+pr-review-report.md
+lychee/
+
+# Python
+__pycache__/
+*.pyc
+
+# WorkBuddy workspace data
+.workbuddy/

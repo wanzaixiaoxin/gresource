@@ -24,7 +24,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
 
-      - name: Check format and bilingual sync
+      - name: Validate data/assets.json
         id: review
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

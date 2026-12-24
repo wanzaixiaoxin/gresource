@@ -1,0 +1,36 @@
+name: Sync generated files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/assets.json"
+      - "scripts/build.py"
+      - ".github/workflows/sync-generated.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate READMEs and interactive index
+        run: python3 scripts/build.py
+
+      - name: Commit regenerated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- README.md README.en.md docs/index.html docs/assets.json; then
+            git add README.md README.en.md docs/index.html docs/assets.json
+            git commit -m "chore: regenerate index from data/assets.json"
+            git push
+          fi

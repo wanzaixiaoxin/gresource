@@ -9,10 +9,41 @@
 
 收集互联网上**免费**的游戏开发素材资源，涵盖图片、精灵、3D 模型、贴图、音频、字体、UI 等。
 
+🔎 [在线筛选页](https://wanzaixiaoxin.github.io/gresource/)（按许可 / 类别 / 关键词查找） · 📄 [结构化数据](data/assets.json)
+
 > ⚠️ **许可提示**：使用前请务必确认每个素材的许可协议。优先选择 **CC0**（公共领域，可商用、无需署名）的素材。
+
+## 🧭 快速查找
+
+| 我想找… | 直达 |
+|---|---|
+| 免署名、可商用（CC0） | [⭐ CC0 精选](#-cc0-精选免署名可商用) · [按许可筛选](https://wanzaixiaoxin.github.io/gresource/?license=CC0) |
+| 2D 精灵 / 像素画 | [2D 分类](#-2d-图片--精灵--像素画) |
+| 低模 3D 模型 | [3D 分类](#-3d-模型) |
+| PBR 贴图 / 材质 | [贴图分类](#-贴图--材质) |
+| 音效 / BGM | [音效](#-音效) · [音乐](#-音乐) |
+| UI / 图标 | [图标 / UI](#-图标--ui) |
+| 让 AI Agent 找素材 | [AI Agent / MCP 工具](#-ai-agent--mcp-工具) |
+
+## ⭐ CC0 精选（免署名可商用）
+
+<!-- BEGIN:CURATED -->
+| 素材 | 类别 | 说明 |
+| :--- | :--- | --- |
+| [Kenney.nl](https://kenney.nl/assets) | 综合素材 | ⭐ 4万+ 素材（2D/3D/UI/音频），免费素材的金标准 |
+| [Pixel Frog](https://pixelfrog-assets.itch.io/) | 2D 精灵 | 高质量像素风素材包 |
+| [Quaternius](https://quaternius.com/) | 3D 模型 | ⭐ 大量低多边形 3D 素材包 |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models) | 3D 模型 | ⭐ 8,500+ 免费带贴图 GLB 3D 模型，免登录下载，附带 [AI 3D 生成](https://mint.gg/free-ai-3d-model-generator) 与 [3D MCP](https://mint.gg/3d-mcp-server) |
+| [ambientCG](https://ambientcg.com/) | 贴图材质 | ⭐ 1500+ PBR 材质，全贴图组 |
+| [Poly Haven](https://polyhaven.com/textures) | 贴图材质 | 照片级 PBR 材质 |
+| [Kenney 音频包](https://kenney.nl/assets?q=audio) | 音效 | 游戏音效/UI 音效 |
+| [UI Pack](https://kenney.nl/assets/ui-pack) | Kenney 精选 | 通用 UI（430 个文件：按钮/面板/滑条） |
+<!-- END:CURATED -->
 
 ## 📑 目录
 
+- [🧭 快速查找](#-快速查找)
+- [⭐ CC0 精选（免署名可商用）](#-cc0-精选免署名可商用)
 - [GitHub 索引仓库](#-github-索引仓库)
 - [AI Agent / MCP 工具](#-ai-agent--mcp-工具)
 - [综合素材站](#-综合素材站)
@@ -27,12 +58,13 @@
 
 ---
 
+<!-- BEGIN:GENERATED -->
 ## 📚 GitHub 索引仓库
 
 其他优秀的同类索引仓库：
 
 | 仓库 | ⭐ Stars | 说明 |
-|------|:---:|------|
+| :--- | :---: | --- |
 | [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | ![stars](https://img.shields.io/github/stars/Calinou/awesome-gamedev?style=flat&logo=github) | 经典 awesome 列表，自由/开源游戏开发资源 |
 | [skywind3000/awesome-gamedev](https://github.com/skywind3000/awesome-gamedev) | ![stars](https://img.shields.io/github/stars/skywind3000/awesome-gamedev?style=flat&logo=github) | 游戏开发资源大全（素材、工具、引擎、教程） |
 | [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0) | ![stars](https://img.shields.io/github/stars/madjin/awesome-cc0?style=flat&logo=github) | 专门收集 CC0 免版权素材 |
@@ -50,14 +82,14 @@
 ### 搜索 / 索引类
 
 | 项目 | ⭐ Stars | 类型 | 说明 |
-|------|:---:|------|------|
+| :--- | :---: | :--- | --- |
 | [sudoriaa/game-asset-finder-mcp](https://github.com/sudoriaa/game-asset-finder-mcp) | ![stars](https://img.shields.io/github/stars/sudoriaa/game-asset-finder-mcp?style=flat&logo=github) | MCP | ⭐ 「搜索优先」MCP，聚合多个公开素材源 + 本地素材库，支持中文关键词扩展、许可标注 |
 | [zhsj0089944/roblox-free-assets.skill](https://github.com/zhsj0089944/roblox-free-assets.skill) | ![stars](https://img.shields.io/github/stars/zhsj0089944/roblox-free-assets.skill?style=flat&logo=github) | Skill | 4176+ 免费商用图标本地索引，搜索→下载→转换全流程，支持中文关键词 |
 
 ### AI 生成类
 
 | 项目 | ⭐ Stars | 类型 | 说明 |
-|------|:---:|------|------|
+| :--- | :---: | :--- | --- |
 | [lightblink/cocos-asset-forge-mcp](https://github.com/lightblink/cocos-asset-forge-mcp) | ![stars](https://img.shields.io/github/stars/lightblink/cocos-asset-forge-mcp?style=flat&logo=github) | MCP | 🇨🇳 面向 Cocos Creator，生成精灵图/序列帧/瓦片图/UI/音效并自动适配导入 |
 | [Flux159/mcp-game-asset-gen](https://github.com/Flux159/mcp-game-asset-gen) | ![stars](https://img.shields.io/github/stars/Flux159/mcp-game-asset-gen?style=flat&logo=github) | MCP | 生成角色设定图、像素画（支持透明背景）、贴图、图生 3D（GLB） |
 | [Ludo-AI/ludo-mcp](https://github.com/Ludo-AI/ludo-mcp) | ![stars](https://img.shields.io/github/stars/Ludo-AI/ludo-mcp?style=flat&logo=github) | MCP | 商业 API：精灵、3D 模型、骨骼动画、音效、音乐、配音（需 API key） |
@@ -66,24 +98,24 @@
 
 > ⚠️ AI 生成素材的版权归属因平台而异，商用前请确认对应平台的服务条款。
 
----
-
 ## 🎯 综合素材站
 
 多类别素材一站式获取：
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Kenney.nl](https://kenney.nl/assets) | CC0 | ⭐ 4万+ 素材（2D/3D/UI/音频），免费素材的金标准 |
 | [OpenGameArt.org](https://opengameart.org/) | 混合 | 社区驱动，可按 CC0/CC-BY/GPL 筛选 |
 | [itch.io 素材区](https://itch.io/game-assets) | 混合 | 大量免费/付费素材包，常有限免 |
 | [CraftPix](https://craftpix.net/freebies/) | 免费区可商用 | 高质量 2D 素材，免费区持续更新 |
 | [GameArt2D](https://www.gameart2d.com/freebies.html) | CC0 | 2D 游戏美术免费区 |
 
+---
+
 ### ⭐ Kenney 精选素材包（全部 CC0）
 
 | 素材包 | 类别 | 说明 |
-|--------|------|------|
+| :--- | :--- | --- |
 | [Space Shooter Redux](https://kenney.nl/assets/space-shooter-redux) | 2D | 太空射击素材（295 个文件：飞船/激光/特效） |
 | [UI Pack](https://kenney.nl/assets/ui-pack) | 2D/UI | 通用 UI（430 个文件：按钮/面板/滑条） |
 | [UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi) | 2D/UI | 科幻风 UI |
@@ -99,12 +131,10 @@
 
 > 📦 也可以下载 [All-in-1 整合包（itch.io）](https://kenney.itch.io/kenney-game-assets-1)，或到 [Kenney 素材总览](https://kenney.nl/assets) 按分类浏览全部 4 万+ 素材。
 
----
-
 ## 🖼️ 2D 图片 / 精灵 / 像素画
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Kenney.nl](https://kenney.nl/assets) | CC0 | 精灵、瓦片集、UI 套件 |
 | [OpenGameArt](https://opengameart.org/) | 混合 | 像素画、精灵表、角色动画 |
 | [Pixel Frog](https://pixelfrog-assets.itch.io/) | CC0 | 高质量像素风素材包 |
@@ -119,7 +149,7 @@
 ## 🧊 3D 模型
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Quaternius](https://quaternius.com/) | CC0 | ⭐ 大量低多边形 3D 素材包 |
 | [KayKit](https://kaylousberg.itch.io/) | CC0 | 精致低模角色/环境包 |
 | [Kenney.nl](https://kenney.nl/assets) | CC0 | 2D + 3D 素材 |
@@ -137,7 +167,7 @@
 ## 🧱 贴图 / 材质
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [ambientCG](https://ambientcg.com/) | CC0 | ⭐ 1500+ PBR 材质，全贴图组 |
 | [Poly Haven](https://polyhaven.com/textures) | CC0 | 照片级 PBR 材质 |
 | [3DTextures.me](https://3dtextures.me/) | CC0 | 1000+ 无缝 PBR 材质 |
@@ -153,7 +183,7 @@
 ### 音效
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Freesound](https://freesound.org/) | 混合 | ⭐ 最大音效社区，注意筛选 CC0 |
 | [Kenney 音频包](https://kenney.nl/assets?q=audio) | CC0 | 游戏音效/UI 音效 |
 | [Zapsplat](https://www.zapsplat.com/) | 免费需署名 | 10万+ 音效和音乐 |
@@ -164,7 +194,7 @@
 ### 音乐
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Incompetech (Kevin MacLeod)](https://incompetech.com/) | CC-BY | ⭐ 海量免版税 BGM，按风格/情绪分类 |
 | [Free Music Archive](https://freemusicarchive.org/) | 混合 | 公共领域/CC 音乐 |
 | [Musopen](https://musopen.org/music/) | 公共领域 | 古典音乐 |
@@ -172,12 +202,10 @@
 | [Bensound](https://www.bensound.com/) | 免费需署名 | 背景音乐 |
 | [Silverman Sound](https://www.silvermansound.com/free-music) | CC-BY | 免费游戏音乐 |
 
----
-
 ## 🎯 图标 / UI
 
 | 站点 | 许可 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Game-Icons.net](https://game-icons.net/) | CC-BY 3.0 | ⭐ 4000+ 游戏专用图标（SVG） |
 | [Kenney UI 套件](https://kenney.nl/assets?q=ui) | CC0 | 完整游戏 UI 素材包 |
 | [World Pixel UI 免费样品](https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker) | 自有协议 | Godot 4 / RPG Maker 像素 UI 样品与 100 个图标，可商用，禁止转售素材；AI 辅助（脚本绘制） |
@@ -189,7 +217,7 @@
 ## 🔤 字体
 
 | 站点 | 说明 |
-|------|------|
+| :--- | --- |
 | [Google Fonts](https://fonts.google.com/) | 开源字体，可商用 |
 | [Font Squirrel](https://www.fontsquirrel.com/) | 免费商用字体筛选 |
 | [DaFont](https://www.dafont.com/) | 注意区分个人/商用许可 |
@@ -200,7 +228,7 @@
 ## 🛠️ 素材制作工具
 
 | 工具 | 类型 | 说明 |
-|------|------|------|
+| :--- | :--- | --- |
 | [Blender](https://www.blender.org/) | 3D | ⭐ 免费开源 3D 建模/动画 |
 | [Aseprite](https://www.aseprite.org/) | 像素画 | 行业标准（付费$20，可自行编译免费） |
 | [Piskel](https://www.piskelapp.com/) | 像素画 | 免费在线像素画编辑器 |
@@ -212,6 +240,7 @@
 | [Audacity](https://www.audacityteam.org/) | 音频 | 免费开源音频编辑 |
 | [Tiled](https://www.mapeditor.org/) | 地图 | 2D 瓦片地图编辑器 |
 | [Lospec](https://lospec.com/) | 调色板 | 像素画调色板/教程 |
+<!-- END:GENERATED -->
 
 ---
 
@@ -233,6 +262,12 @@
 ## 🤝 贡献
 
 欢迎提交 Issue / PR 补充更多优质免费素材资源！
+
+### 如何新增资源
+
+1. 在 [`data/assets.json`](data/assets.json) 的 `resources` 中追加一条记录，填写 `url`、`license`、`commercial`、`attribution` 与 `desc_zh`；**只需填写一种语言**，英文描述可留空由社区后续补译；
+2. 提交 PR 即可，CI 会校验数据格式与新增链接，合并后自动生成中英 README 与筛选页，无需手工同步；
+3. 想在本地预览生成结果，可选运行 `python3 scripts/build.py`。
 
 ### 贡献者
 
