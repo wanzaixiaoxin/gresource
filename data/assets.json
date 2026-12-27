@@ -1540,6 +1540,22 @@
       "desc_en": "Polished low-poly character/environment kits"
     },
     {
+      "id": "horrd-packs",
+      "category": "3d",
+      "name": "Horrd",
+      "name_en": "Horrd",
+      "url": "https://horrd.com/packs/",
+      "license": "CC0",
+      "license_label": {
+        "zh": "CC0",
+        "en": "CC0"
+      },
+      "commercial": true,
+      "attribution": false,
+      "desc_zh": "植物、椅子和炊具模型包，每包 20 个 GLB 模型，可对比三角面数和文件大小",
+      "desc_en": "Plant, chair and cookware packs with 20 GLB models each. Compare triangle counts and file sizes before downloading."
+    },
+    {
       "id": "3d-kenney-nl",
       "category": "3d",
       "name": "Kenney.nl",
