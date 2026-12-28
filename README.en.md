@@ -152,6 +152,7 @@ Multi-category assets in one place:
 | :--- | :--- | --- |
 | [Quaternius](https://quaternius.com/) | CC0 | ⭐ Huge library of low-poly 3D packs |
 | [KayKit](https://kaylousberg.itch.io/) | CC0 | Polished low-poly character/environment kits |
+| [Horrd](https://horrd.com/packs/) | CC0 | Plant, chair and cookware packs with 20 GLB models each. Compare triangle counts and file sizes before downloading. |
 | [Kenney.nl](https://kenney.nl/assets) | CC0 | 2D + 3D assets |
 | [Poly Haven](https://polyhaven.com/) | CC0 | Professional-grade models / textures / HDRIs |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) | CC0 | ⭐ 8,500+ free textured GLB 3D models, no login required; includes [AI 3D generation](https://mint.gg/free-ai-3d-model-generator) and [3D MCP](https://mint.gg/3d-mcp-server) |

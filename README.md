@@ -152,6 +152,7 @@
 | :--- | :--- | --- |
 | [Quaternius](https://quaternius.com/) | CC0 | ⭐ 大量低多边形 3D 素材包 |
 | [KayKit](https://kaylousberg.itch.io/) | CC0 | 精致低模角色/环境包 |
+| [Horrd](https://horrd.com/packs/) | CC0 | 植物、椅子和炊具模型包，每包 20 个 GLB 模型，可对比三角面数和文件大小 |
 | [Kenney.nl](https://kenney.nl/assets) | CC0 | 2D + 3D 素材 |
 | [Poly Haven](https://polyhaven.com/) | CC0 | 专业级 3D 模型 / 贴图 / HDRI |
 | [Mint Free 3D Models](https://mint.gg/free-3d-models) | CC0 | ⭐ 8,500+ 免费带贴图 GLB 3D 模型，免登录下载，附带 [AI 3D 生成](https://mint.gg/free-ai-3d-model-generator) 与 [3D MCP](https://mint.gg/3d-mcp-server) |
