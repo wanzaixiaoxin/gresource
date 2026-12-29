@@ -274,7 +274,7 @@ Issues and PRs are welcome — suggest more high-quality free asset resources!
 
 Thanks to these people for contributing to this project:
 
-[![Contributors](https://contrib.rocks/image?repo=wanzaixiaoxin/gresource)](https://github.com/wanzaixiaoxin/gresource/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=wanzaixiaoxin/gresource&max=100)](https://github.com/wanzaixiaoxin/gresource/graphs/contributors)
 
 ## License
 

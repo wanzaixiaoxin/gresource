@@ -274,7 +274,7 @@
 
 感谢以下贡献者对本项目的付出：
 
-[![Contributors](https://contrib.rocks/image?repo=wanzaixiaoxin/gresource)](https://github.com/wanzaixiaoxin/gresource/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=wanzaixiaoxin/gresource&max=100)](https://github.com/wanzaixiaoxin/gresource/graphs/contributors)
 
 ## License
 
